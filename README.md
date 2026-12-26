@@ -10,6 +10,14 @@ Predict whether a customer has a purchase history (`Purchase_History`) using cus
 
 Can retail customer attributes distinguish customers with a recorded purchase from those without one? This project classifies `Purchase_History`. The dataset has no time-based holdout, so these results do not establish future purchase behavior.
 
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
 ## Run in VS Code
 
 1. Open this folder and select a Python environment with the Python and Jupyter extensions installed.
@@ -27,7 +35,11 @@ The script excludes Customer_ID, treats sentinel values and invalid ages, income
 
 | Model | Accuracy | ROC AUC |
 | --- | ---: | ---: |
-| Logistic regression | 50.15% | 0.5015 |
-| Random forest | 50.19% | 0.4962 |
+| Logistic regression | 50.16% | 0.5012 |
+| Random forest | 50.84% | 0.4968 |
 
 Always choosing the majority class would correctly classify 11,994 of 20,000 records (59.97%). Neither model beats that baseline. Both ROC AUC values are close to chance. Before using these predictions for targeting, verify how the label was generated and evaluate features available before the purchase date.
+
+
+## Author
+Ravisagar Joshi
