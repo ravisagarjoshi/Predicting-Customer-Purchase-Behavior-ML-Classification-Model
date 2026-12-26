@@ -1,0 +1,5 @@
+Retail_Customer_Insights.csv
+purchase_predictions.csv
+.venv/
+.ipynb_checkpoints/
+__pycache__/
