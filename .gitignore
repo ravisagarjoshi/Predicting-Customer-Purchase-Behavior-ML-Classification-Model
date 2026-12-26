@@ -3,3 +3,6 @@ purchase_predictions.csv
 .venv/
 .ipynb_checkpoints/
 __pycache__/
+test_predictions-v2.csv
+*.joblib
+*.pkl
