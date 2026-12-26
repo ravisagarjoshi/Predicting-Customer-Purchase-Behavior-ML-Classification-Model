@@ -43,3 +43,5 @@ Always choosing the majority class would correctly classify 11,994 of 20,000 rec
 
 ## Author
 Ravisagar Joshi
+
+-------------------
